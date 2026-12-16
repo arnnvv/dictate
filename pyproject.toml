@@ -1,0 +1,11 @@
+[project]
+name = "dictate"
+version = "0.1.0"
+description = "Local push-to-talk dictation (Hindi + English) for macOS"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "mlx-whisper",
+    "numpy",
+    "sounddevice",
+    "pynput",
+]
